@@ -78,9 +78,10 @@
                 </nav>
                 
                 <!-- Status Flutuante -->
-                <div id="status-flutuante" class="fixed bottom-6 right-24 z-40 flex items-center gap-2 px-3 py-2 rounded-full bg-[#010D3B]/90 backdrop-blur-md border border-gold-dark/50 text-xs shadow-lg transition-all duration-300">
-                    <span id="status-ponto" class="w-2.5 h-2.5 rounded-full"></span>
-                </div>
+                <div id="status-flutuante" class="fixed bottom-6 right-24 z-40 flex items-center gap-2.5 px-3.5 py-2 rounded-full bg-[#010D3B]/95 backdrop-blur-md border border-gold-dark/50 text-xs shadow-lg transition-all duration-300">
+    <span id="status-ponto" class="w-2.5 h-2.5 rounded-full shrink-0"></span>
+    <span id="status-texto" class="text-cream-100 font-medium tracking-wide"></span>
+</div>
 
                 <!-- Mobile Hamburger Button -->
                 <div class="md:hidden flex items-center">
@@ -717,26 +718,28 @@
 
         // Business Hours Status Indicator
         function Online() {
-            const horaAtual = new Date();
-            const horario = horaAtual.getHours();
-            const Dia = horaAtual.getDay();
+    const horaAtual = new Date();
+    const horario = horaAtual.getHours();
+    const Dia = horaAtual.getDay();
 
-            const diaUtil = Dia >= 1 && Dia <= 5;
-            const horarioUtil = horario >= 9 && horario < 18;
-            const ponto = document.getElementById("status-ponto");
+    const diaUtil = Dia >= 1 && Dia <= 5;
+    const horarioUtil = horario >= 9 && horario < 18;
+    
+    const ponto = document.getElementById("status-ponto");
+    const texto = document.getElementById("status-texto");
 
-            if (diaUtil && horarioUtil) {
-                ponto.className = "w-2.5 h-2.5 rounded-full bg-emerald-500 animate-pulse shadow-[0_0_8px_#10B981]";
-                ponto.setAttribute("aria-label", "Online");
-                ponto.setAttribute("title", "Online - Atendimento em horário comercial");
-            } else {
-                ponto.className = "w-2.5 h-2.5 rounded-full bg-red-500 animate-pulse shadow-[0_0_8px_#EF4444]";
-                ponto.setAttribute("aria-label", "Offline");
-                ponto.setAttribute("title", "Offline - Deixe sua mensagem");
-            }
-        }
+    if (diaUtil && horarioUtil) {
+        ponto.className = "w-2.5 h-2.5 rounded-full bg-emerald-500 animate-pulse shadow-[0_0_8px_#10B981] shrink-0";
+        texto.textContent = "Advogada online agora";
+        ponto.setAttribute("aria-label", "Advogada online agora");
+    } else {
+        ponto.className = "w-2.5 h-2.5 rounded-full bg-amber-500 animate-pulse shadow-[0_0_8px_#F59E0B] shrink-0";
+        texto.textContent = "Fora do horário • Deixe sua mensagem";
+        ponto.setAttribute("aria-label", "Fora do horário comercial - Deixe sua mensagem");
+    }
+}
 
-        Online();
+Online();
         window.addEventListener('scroll', revealOnScroll);
         window.addEventListener('load', revealOnScroll);
     </script>
