@@ -11,6 +11,9 @@
     <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
     
     <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- Custom CSS -->
     <link rel="stylesheet" href="style.css">
 
     <!-- Tailwind CSS CDN -->
@@ -22,19 +25,20 @@
                     colors: {
                         burgundy: {
                             900: '#1A0C12',
-                            800: '#2B141D', // Primary dark background
-                            700: '#3D1C29', // Secondary card background
+                            800: '#2B141D',
+                            700: '#3D1C29',
                             600: '#542639',
                             500: '#6C324B',
                         },
                         gold: {
-                            light: '#F4E0A5',
-                            DEFAULT: '#D4AF37', // Accent gold
-                            dark: '#AA8828',
+                            champagne: '#E7D59B', // Tom claro para títulos de destaque
+                            light: '#DFC46F',     // Ouro acetinado claro
+                            DEFAULT: '#C9A74E',   // Ouro principal equilibrado
+                            dark: '#8E732B',      // Ouro bronze escuro para bordas
                         },
                         cream: {
                             100: '#FAF6F0',
-                            200: '#F4EBEB', // Subtle body text accent
+                            200: '#F4EBEB',
                             300: '#E2D5D5',
                         }
                     },
@@ -47,10 +51,8 @@
             }
         }
     </script>
-
-    
 </head>
-<body class="selection:bg-gold selection:text-burgundy-900">
+<body class="selection:bg-gold selection:text-[#010D3B]">
 
     <!-- HEADER / NAVIGATION -->
     <header class="fixed top-0 left-0 w-full z-50 bg-[#01145A] glass-header transition-all duration-300">
@@ -58,36 +60,31 @@
             <div id="topo" class="flex items-center justify-between h-20">
                 <!-- Logo -->
                 <a href="#" class="flex items-center gap-3 group">
-                    <div class="w-10 h-10  flex items-center justify-center bg-blue-1000/80 group-hover:border-gold transition-colors">
-                      <img src="img/Logo - Janaina Lopes.png">                   
- </div>
+                    <div class="w-10 h-10 flex items-center justify-center bg-blue-1000/80 group-hover:border-gold transition-colors">
+                        <img src="img/Logo - Janaina Lopes.png" alt="Logo Janaina Lopes">                   
+                    </div>
                     <div class="flex flex-col">
-                        <span class="font-serif text-lg font-semibold text-cream-100 tracking-wide leading-tight group-hover:text-gold transition-colors">Janaina Lopes</span>
-                        <span class="text-[10px] uppercase tracking-widest text-gold/80 font-medium">Advocacia & Consultoria</span>
+                        <span class="font-serif text-lg font-semibold text-cream-100 tracking-wide leading-tight group-hover:text-gold-champagne transition-colors">Janaina Lopes</span>
+                        <span class="text-[10px] uppercase tracking-widest text-gold font-medium">Advocacia & Consultoria</span>
                     </div>
                 </a>
 
                 <!-- Desktop Menu -->
                 <nav class="hidden md:flex items-center space-x-8">
-                    <a href="#quem-somos" class="text-sm font-medium text-cream-200 hover:text-gold transition-colors relative py-1 after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-[2px] after:bg-gold hover:after:w-full after:transition-all">Quem sou eu?</a>
-                    <a href="#areas-atuacao" class="text-sm font-medium text-cream-200 hover:text-gold transition-colors relative py-1 after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-[2px] after:bg-gold hover:after:w-full after:transition-all">Áreas de atuação</a>
-                    <a href="#retorno-clientes" class="text-sm font-medium text-cream-200 hover:text-gold transition-colors relative py-1 after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-[2px] after:bg-gold hover:after:w-full after:transition-all">Retorno clientes</a>
-                    <a href="#fale-conosco" class="text-sm font-medium text-cream-200 hover:text-gold transition-colors relative py-1 after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-[2px] after:bg-gold hover:after:w-full after:transition-all">Fale conosco</a>
+                    <a href="#quem-somos" class="text-sm font-medium text-cream-200 hover:text-gold-champagne transition-colors relative py-1 after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-[2px] after:bg-gold hover:after:w-full after:transition-all">Quem sou eu?</a>
+                    <a href="#areas-atuacao" class="text-sm font-medium text-cream-200 hover:text-gold-champagne transition-colors relative py-1 after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-[2px] after:bg-gold hover:after:w-full after:transition-all">Áreas de atuação</a>
+                    <a href="#retorno-clientes" class="text-sm font-medium text-cream-200 hover:text-gold-champagne transition-colors relative py-1 after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-[2px] after:bg-gold hover:after:w-full after:transition-all">Retorno clientes</a>
+                    <a href="#fale-conosco" class="text-sm font-medium text-cream-200 hover:text-gold-champagne transition-colors relative py-1 after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-[2px] after:bg-gold hover:after:w-full after:transition-all">Fale conosco</a>
                 </nav>
                 
-                <!-- Action CTA -->
-                <!--<div class="hidden lg:flex items-center">
-                    <a href="https://wa.me/5511953584154?text=Olá,%20Dra.%20Janaina.%20Gostaria%20de%20agendar%20uma%20avaliação." target="_blank" rel="noopener noreferrer" class="gold-btn text-xs uppercase tracking-wider px-5 py-2.5 rounded-full flex items-center gap-2">
-                        <i class="fa-brands fa-whatsapp text-sm"></i>
-                        <span>Agendar Avaliação</span>
-                    </a>
-                </div>-->
-                <div id="status-flutuante" class="fixed bottom-6 right-6 z-40 flex items-center gap-2 px-3 py-2 rounded-full bg-[#042372]/90 backdrop-blur-md border border-[#CDCA7C]/30 text-xs shadow-lg transition-all duration-300">
-    <span id="status-ponto" class="w-2.5 h-2.5 rounded-full"></span>
-</div>
+                <!-- Status Flutuante -->
+                <div id="status-flutuante" class="fixed bottom-6 right-24 z-40 flex items-center gap-2 px-3 py-2 rounded-full bg-[#010D3B]/90 backdrop-blur-md border border-gold-dark/50 text-xs shadow-lg transition-all duration-300">
+                    <span id="status-ponto" class="w-2.5 h-2.5 rounded-full"></span>
+                </div>
+
                 <!-- Mobile Hamburger Button -->
                 <div class="md:hidden flex items-center">
-                    <button id="mobile-menu-btn" type="button" class="text-cream-200 hover:text-gold focus:outline-none p-2" aria-label="Abrir Menu">
+                    <button id="mobile-menu-btn" type="button" class="text-cream-200 hover:text-gold-champagne focus:outline-none p-2" aria-label="Abrir Menu">
                         <i class="fa-solid fa-bars text-xl"></i>
                     </button>
                 </div>
@@ -95,11 +92,11 @@
         </div>
 
         <!-- Mobile Drawer Menu -->
-        <div id="mobile-menu" class="hidden md:hidden bg-[#01145A]/95 border-b border-gold/20 backdrop-blur-lg px-4 pt-3 pb-6 space-y-3">
-            <a href="#quem-somos" class="mobile-link block py-2 text-base font-medium text-cream-200 hover:text-[#F6F295] border-b border-burgundy-700">Quem sou eu?</a>
-            <a href="#areas-atuacao" class="mobile-link block py-2 text-base font-medium text-cream-200 hover:text-[#F6F295] border-b border-burgundy-700">Áreas de atuação</a>
-            <a href="#retorno-clientes" class="mobile-link block py-2 text-base font-medium text-cream-200 hover:text-[#F6F295] border-b border-burgundy-700">Retorno clientes</a>
-            <a href="#fale-conosco" class="mobile-link block py-2 text-base font-medium text-cream-200 hover:text-[#F6F295] border-b border-burgundy-700">Fale conosco</a>
+        <div id="mobile-menu" class="hidden md:hidden bg-[#01145A]/95 border-b border-gold-dark/40 backdrop-blur-lg px-4 pt-3 pb-6 space-y-3">
+            <a href="#quem-somos" class="mobile-link block py-2 text-base font-medium text-cream-200 hover:text-gold-champagne border-b border-gold-dark/20">Quem sou eu?</a>
+            <a href="#areas-atuacao" class="mobile-link block py-2 text-base font-medium text-cream-200 hover:text-gold-champagne border-b border-gold-dark/20">Áreas de atuação</a>
+            <a href="#retorno-clientes" class="mobile-link block py-2 text-base font-medium text-cream-200 hover:text-gold-champagne border-b border-gold-dark/20">Retorno clientes</a>
+            <a href="#fale-conosco" class="mobile-link block py-2 text-base font-medium text-cream-200 hover:text-gold-champagne border-b border-gold-dark/20">Fale conosco</a>
             <div class="pt-2">
                 <a href="https://wa.me/5511953584154?text=Olá,%20Dra.%20Janaina.%20Gostaria%20de%20agendar%20uma%20consulta." target="_blank" rel="noopener noreferrer" class="gold-btn w-full text-center text-xs uppercase tracking-wider py-3 rounded-full flex items-center justify-center gap-2">
                     <i class="fa-brands fa-whatsapp text-sm"></i>
@@ -112,7 +109,7 @@
     <!-- SECTION 1: HERO & QUEM SOU EU -->
     <section id="quem-somos" class="relative pt-32 pb-20 md:pt-40 md:pb-28 overflow-hidden">
         <!-- Background Ambient Glow -->
-        <div class="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-burgundy-600/20 rounded-full blur-[120px] pointer-events-none"></div>
+        <div class="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] bg-blue-900/20 rounded-full blur-[120px] pointer-events-none"></div>
         <div class="absolute bottom-10 right-0 w-[400px] h-[400px] bg-gold/5 rounded-full blur-[100px] pointer-events-none"></div>
 
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
@@ -121,15 +118,15 @@
                 <!-- Left Text Column -->
                 <div class="lg:col-span-7 space-y-6 reveal">
                     <!-- Badge -->
-                    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-gold/30 bg-burgundy-700/50 backdrop-blur-sm">
+                    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-gold-dark/50 bg-[#010D3B]/60 backdrop-blur-sm">
                         <i class="fa-solid fa-scale-balanced text-gold text-xs"></i>
-                        <span class="text-xs font-semibold uppercase tracking-wider text-gold">OAB-SP 473.360</span>
+                        <span class="text-xs font-semibold uppercase tracking-wider text-gold-light">OAB-SP 473.360</span>
                     </div>
 
                     <!-- Main Heading -->
                     <h1 class="font-serif text-3xl sm:text-4xl md:text-5xl font-bold leading-tight text-cream-100">
                         Janaina Lopes
-                        <span class="block text-2xl sm:text-3xl font-normal text-gold mt-2 font-serif italic">
+                        <span class="block text-2xl sm:text-3xl font-normal text-gold-champagne mt-2 font-serif italic">
                             Advogada especialista em Direito de Família e Sucessões
                         </span>
                     </h1>
@@ -138,30 +135,30 @@
 
                     <!-- Structured Biography Text -->
                     <div class="space-y-4 text-cream-200/90 text-sm sm:text-base leading-relaxed font-light text-justify">
-    <p class="text-base sm:text-lg text-cream-100 font-medium leading-relaxed">
-        Janaina Lopes é advogada, com atuação voltada especialmente ao Direito de Família e Sucessões.
-    </p>
+                        <p class="text-base sm:text-lg text-cream-100 font-medium leading-relaxed">
+                            Janaina Lopes é advogada, com atuação voltada especialmente ao Direito de Família e Sucessões.
+                        </p>
 
-    <p class="text-base sm:text-lg">
-        Sua prática profissional é direcionada à orientação e representação de pessoas em questões que envolvem relações familiares, buscando oferecer um atendimento técnico, estratégico e, ao mesmo tempo, humanizado.
-    </p>
+                        <p class="text-base sm:text-lg">
+                            Sua prática profissional é direcionada à orientação e representação de pessoas em questões que envolvem relações familiares, buscando oferecer um atendimento técnico, estratégico e, ao mesmo tempo, humanizado.
+                        </p>
 
-    <div class="p-4 rounded-xl bg-[#01145A] border-l-2 border-gold my-4 text-cream-100 italic">
-        É pós-graduada em Direito de Família e Sucessões, formação que complementa sua atuação profissional e seu compromisso com o constante aperfeiçoamento jurídico.
-    </div>
+                        <div class="p-4 rounded-xl bg-[#010D3B]/70 border-l-2 border-gold my-4 text-cream-100 italic">
+                            É pós-graduada em Direito de Família e Sucessões, formação que complementa sua atuação profissional e seu compromisso com o constante aperfeiçoamento jurídico.
+                        </div>
 
-    <p>
-        Ao longo de sua trajetória, vem construindo uma advocacia pautada pela escuta, responsabilidade e busca por soluções jurídicas adequadas à realidade de cada cliente, especialmente em situações que envolvem alimentos, guarda, convivência familiar, divórcio, partilha de bens, sucessões e demais questões relacionadas ao Direito de Família.
-    </p>
+                        <p>
+                            Ao longo de sua trajetória, vem construindo uma advocacia pautada pela escuta, responsabilidade e busca por soluções jurídicas adequadas à realidade de cada cliente, especialmente em situações que envolvem alimentos, guarda, convivência familiar, divórcio, partilha de bens, sucessões e demais questões relacionadas ao Direito de Família.
+                        </p>
 
-    <p>
-        Mais do que apresentar respostas jurídicas, seu trabalho busca proporcionar ao cliente clareza sobre seus direitos, segurança para tomar decisões e orientação em cada etapa do processo.
-    </p>
+                        <p>
+                            Mais do que apresentar respostas jurídicas, seu trabalho busca proporcionar ao cliente clareza sobre seus direitos, segurança para tomar decisões e orientação em cada etapa do processo.
+                        </p>
 
-    <p class="font-medium text-gold/90">
-        Sua atuação é baseada na união entre conhecimento jurídico, atendimento próximo e estratégias individualizadas, porque cada família possui uma história e cada caso merece ser analisado de forma particular.
-    </p>
-</div>
+                        <p class="font-medium text-gold-champagne">
+                            Sua atuação é baseada na união entre conhecimento jurídico, atendimento próximo e estratégias individualizadas, porque cada família possui uma história e cada caso merece ser analisado de forma particular.
+                        </p>
+                    </div>
 
                     <!-- Hero Call To Action -->
                     <div class="pt-4 flex flex-wrap gap-4 items-center">
@@ -169,54 +166,38 @@
                             <span>Solicitar Atendimento</span>
                             <i class="fa-solid fa-arrow-right text-xs"></i>
                         </a>
-                        <a href="#areas-atuacao" class="px-6 py-3.5 rounded-full text-sm font-medium border border-gold/30 hover:border-gold text-cream-200 hover:text-gold transition-colors flex items-center gap-2">
-                            <i class="fa-solid fa-gavel text-xs"></i>
+                        <a href="#areas-atuacao" class="px-6 py-3.5 rounded-full text-sm font-medium border border-gold-dark/60 hover:border-gold-light text-cream-200 hover:text-gold-champagne transition-colors flex items-center gap-2">
+                            <i class="fa-solid fa-gavel text-xs text-gold"></i>
                             <span>Ver Áreas de Atuação</span>
                         </a>
                     </div>
                 </div>
 
-                <!-- Right Column: Profile Image / Gallery Placeholder -->
-                <div class="lg:col-span-5 reveal ">
+                <!-- Right Column: Profile Image -->
+                <div class="lg:col-span-5 reveal">
                     <div class="relative max-w-md mx-auto lg:max-w-none">
                         <!-- Decorative Backdrop Frame -->
-                        <div class="absolute -inset-2 rounded-2xl bg-gradient-to-tr from-gold/30 via-[#0B49F3] to-gold/10 opacity-70 blur-lg"></div>
+                        <div class="absolute -inset-2 rounded-2xl bg-gradient-to-tr from-gold-dark/40 via-[#042DA4] to-gold/20 opacity-70 blur-lg"></div>
                         
                         <!-- Main Card Frame -->
                         <div class="relative rounded-2xl overflow-hidden glass-card p-3">
                             <!-- Image Holder -->
                             <div class="relative w-full aspect-[4/5] rounded-xl overflow-hidden bg-[#01145A] flex items-center justify-center group">
-    <img src="img/WhatsApp Image 2026-11-11 at 11.27.01.jpeg" 
-         alt="Dra. Janaina Lopes - Advogada especialista em Direito de Família e Sucessões" 
-         class="w-full h-full object-cover object-center transition-transform duration-700 group-hover:scale-105"
-         onerror="this.onerror=null; this.src='https://placehold.co/600x750/2B141D/F4EBEB?text=Janaina+Lopes+Advocacia';" />
-    
-    <!-- Overlay badge inside photo 
-    <div class="absolute bottom-4 left-4 right-4 p-4 rounded-xl bg-[#01145A] backdrop-blur-md border border-gold/30">
-        <div class="flex items-center justify-between">
-            <div>
-                <p class="font-serif font-bold text-cream-100 text-base">Dra. Janaina Lopes</p>
-                <p class="text-xs text-gold">Direito de Família & Sucessões</p>
-            </div>
-            <div class="w-8 h-8 rounded-full bg-[#01145A] flex items-center justify-center border border-gold/40">
-                <i class="fa-solid fa-shield-halved text-gold text-xs"></i>
-            </div>
-        </div>-->
-    </div>
-</div>
-</div>
-                            
-
-                            <!-- Mini Gallery/Credentials Pill Bar -->
-                         
-                   
+                                <img src="img/WhatsApp Image 2026-11-11 at 11.27.01.jpeg" 
+                                     alt="Dra. Janaina Lopes - Advogada especialista em Direito de Família e Sucessões" 
+                                     class="w-full h-full object-cover object-center transition-transform duration-700 group-hover:scale-105"
+                                     onerror="this.onerror=null; this.src='https://placehold.co/600x750/010D3B/E7D59B?text=Janaina+Lopes+Advocacia';" />
+                            </div>
+                        </div>
+                    </div>
+                </div>
 
             </div>
         </div>
     </section>
 
     <!-- SECTION 2: ÁREAS DE ATUAÇÃO -->
-    <section id="areas-atuacao" class="py-20 md:py-28 bg-[#01145A] relative border-y border-gold/10">
+    <section id="areas-atuacao" class="py-20 md:py-28 bg-[#01145A] relative border-y border-gold-dark/30">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
             
             <!-- Section Header -->
@@ -232,168 +213,231 @@
             <!-- Services Grid -->
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
                 
-    <!-- Card 1 -->
-    <div class="glass-card rounded-2xl p-6 flex flex-col justify-between reveal bg-[#01145A] hover:bg-[#042DA4] transition-colors duration-300">
-        <div>
-           
-            <h3 class="font-serif text-xl font-bold text-[#CDCA7C] mb-3">Divórcio e Dissolução Familiar</h3>
-            <p class="text-cream-200/80 text-xs sm:text-sm leading-relaxed">
-                Atuação em divórcios consensuais e litigiosos, definição de questões relacionadas aos filhos e partilha de bens.
-            </p>
-        </div>
-    </div>
-
-    <!-- Card 2 -->
-    <div class="glass-card rounded-2xl p-6 flex flex-col justify-between reveal bg-[#01145A] hover:bg-[#042DA4] transition-colors duration-300">
-        <div>
-            
-            <h3 class="font-serif text-xl font-bold text-[#CDCA7C] mb-3">Guarda e Convivência</h3>
-            <p class="text-cream-200/80 text-xs sm:text-sm leading-relaxed">
-                Orientação e atuação em questões de guarda; Regulamentação de convivência; Alteração de regime de guarda; Situações que envolvam o melhor interesse dos filhos; Alienação parental.
-            </p>
-        </div>
-    </div>
-
-    <!-- Card 3 -->
-    <div class="glass-card rounded-2xl p-6 flex flex-col justify-between reveal bg-[#01145A] hover:bg-[#042DA4] transition-colors duration-300">
-        <div>
-            
-            <h3 class="font-serif text-xl font-bold text-[#CDCA7C] mb-3">Pensão Alimentícia</h3>
-            <p class="text-cream-200/80 text-xs sm:text-sm leading-relaxed">
-                Atuação em ações de fixação; Revisão; Exoneração; Cobrança de alimentos; Considerando as necessidades de quem recebe e as possibilidades de quem paga.
-            </p>
-        </div>
-    </div>
-
-    <!-- Card 4 -->
-    <div class="glass-card rounded-2xl p-6 flex flex-col justify-between reveal bg-[#01145A] hover:bg-[#042DA4] transition-colors duration-300">
-        <div>
-            
-            <h3 class="font-serif text-xl font-bold text-[#CDCA7C] mb-3">Inventário e Sucessões</h3>
-            <p class="text-cream-200/80 text-xs sm:text-sm leading-relaxed">
-                Assessoria em inventários judiciais e extrajudiciais; Partilha de bens; Testamentos e demais questões relacionadas à sucessão.
-            </p>
-        </div>
-    </div>
-
-    <!-- Card 5 -->
-    <div class="glass-card rounded-2xl p-6 flex flex-col justify-between reveal bg-[#01145A] hover:bg-[#042DA4] transition-colors duration-300">
-        <div>
-            
-            <h3 class="font-serif text-xl font-bold text-[#CDCA7C] mb-3">União Estável</h3>
-            <p class="text-cream-200/80 text-xs sm:text-sm leading-relaxed">
-                Reconhecimento e dissolução de união estável; Contrato de namoro; Contrato de convivência; Definição e alteração do regime de bens.
-            </p>
-        </div>
-    </div>
-
-    <!-- Card 6 -->
-    <div class="glass-card rounded-2xl p-6 flex flex-col justify-between reveal bg-[#01145A] hover:bg-[#042DA4] transition-colors duration-300">
-        <div>
-            
-            <h3 class="font-serif text-xl font-bold text-[#CDCA7C] mb-3">Filiação</h3>
-            <p class="text-cream-200/80 text-xs sm:text-sm leading-relaxed">
-                Investigação ou reconhecimento de paternidade e outras questões relacionadas à filiação.
-            </p>
-        </div>
-    </div>
-
-    <!-- Card 7 -->
-    <div class="glass-card rounded-2xl p-6 flex flex-col justify-between reveal bg-[#01145A] hover:bg-[#042DA4] transition-colors duration-300">
-        <div>
-            
-            <h3 class="font-serif text-xl font-bold text-[#CDCA7C] mb-3">Tutela e Curatela</h3>
-            <p class="text-cream-200/80 text-xs sm:text-sm leading-relaxed">
-                Ação de tutela e definição do responsável legal; Curatela e tomada de decisões; Nomeação, substituição ou remoção de tutor/curador; Prestação de contas e proteção patrimonial.
-            </p>
-        </div>
-    </div>
-
-    <!-- Card 8 -->
-    <div class="glass-card rounded-2xl p-6 flex flex-col justify-between reveal bg-[#01145A] hover:bg-[#042DA4] transition-colors duration-300">
-        <div>
-            
-            <h3 class="font-serif text-xl font-bold text-[#CDCA7C] mb-3">Planejamento Familiar e Patrimonial</h3>
-            <p class="text-cream-200/80 text-xs sm:text-sm leading-relaxed">
-                Orientação jurídica para organização do patrimônio e planejamento sucessório, buscando maior segurança jurídica para a família e preservação do patrimônio.
-            </p>
-        </div>
-    </div>
-
-</div>
-        <!-- Grid de Prints de Depoimentos -->
-       <!-- SECTION 3: RETORNO CLIENTES -->
-<section id="retorno-clientes" class="py-20 md:py-28 relative overflow-hidden bg-[#01145A]">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-        
-        <!-- Section Header -->
-        <div class="text-center max-w-3xl mx-auto mb-12 space-y-4 reveal">
-            <span class="text-xs font-bold uppercase tracking-widest text-gold">Depoimentos & Experiências</span>
-            <h2 class="font-serif text-3xl sm:text-4xl font-bold text-cream-100">Retorno dos Clientes</h2>
-            <div class="w-16 h-1 bg-gold mx-auto rounded-full"></div>
-            <p class="text-cream-200/80 text-sm sm:text-base">
-                A confiança depositada no trabalho é o maior indicador de um atendimento fundamentado em empatia, ética e excelência.
-            </p>
-
-            <!-- Texto Instrucional -->
-            <p class="text-xs text-gold/90 font-medium flex items-center justify-center gap-2 pt-2">
-                <i class="fa-solid fa-magnifying-glass-plus text-xs animate-bounce"></i>
-                <span>Passe o mouse sobre o print para ampliá-lo na tela.</span>
-            </p>
-        </div>
-
-        <!-- Grid de Prints de Depoimentos -->
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-            
-            <!-- Card Print 1 -->
-            <div class="glass-card rounded-2xl p-3 bg-[#01145A] border border-gold/20 reveal hover:border-gold/50 transition-all duration-300 relative group z-10 hover:z-50">
-                <div class="relative w-full aspect-[3/4] rounded-xl overflow-hidden bg-[#010D3B] border border-gold/15 transition-all duration-300 transform group-hover:scale-125 md:group-hover:scale-150 group-hover:shadow-[0_20px_50px_rgba(0,0,0,0.8)] group-hover:border-gold">
-                    <img src="img/print1.jpeg" 
-                         alt="Depoimento 1" 
-                         onclick="window.open(this.src, '_blank')"
-                         class="w-full h-full object-cover object-top rounded-lg cursor-pointer transition-all duration-300 group-hover:object-contain bg-[#010D3B]"
-                         onerror="this.onerror=null; this.src='https://placehold.co/400x500/010D3B/CDCA7C?text=Print+1';" />
+                <!-- Card 1 -->
+                <div class="glass-card rounded-2xl p-6 flex flex-col justify-between reveal bg-[#01145A] hover:bg-[#042DA4] transition-colors duration-300">
+                    <div>
+                        <h3 class="font-serif text-xl font-bold text-gold-champagne mb-3">Divórcio e Dissolução Familiar</h3>
+                        <p class="text-cream-200/80 text-xs sm:text-sm leading-relaxed">
+                            Atuação em divórcios consensuais e litigiosos, definição de questões relacionadas aos filhos e partilha de bens.
+                        </p>
+                    </div>
                 </div>
+
+                <!-- Card 2 -->
+                <div class="glass-card rounded-2xl p-6 flex flex-col justify-between reveal bg-[#01145A] hover:bg-[#042DA4] transition-colors duration-300">
+                    <div>
+                        <h3 class="font-serif text-xl font-bold text-gold-champagne mb-3">Guarda e Convivência</h3>
+                        <p class="text-cream-200/80 text-xs sm:text-sm leading-relaxed">
+                            Orientação e atuação em questões de guarda; Regulamentação de convivência; Alteração de regime de guarda; Situações que envolvam o melhor interesse dos filhos; Alienação parental.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="glass-card rounded-2xl p-6 flex flex-col justify-between reveal bg-[#01145A] hover:bg-[#042DA4] transition-colors duration-300">
+                    <div>
+                        <h3 class="font-serif text-xl font-bold text-gold-champagne mb-3">Pensão Alimentícia</h3>
+                        <p class="text-cream-200/80 text-xs sm:text-sm leading-relaxed">
+                            Atuação em ações de fixação; Revisão; Exoneração; Cobrança de alimentos; Considerando as necessidades de quem recebe e as possibilidades de quem paga.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="glass-card rounded-2xl p-6 flex flex-col justify-between reveal bg-[#01145A] hover:bg-[#042DA4] transition-colors duration-300">
+                    <div>
+                        <h3 class="font-serif text-xl font-bold text-gold-champagne mb-3">Inventário e Sucessões</h3>
+                        <p class="text-cream-200/80 text-xs sm:text-sm leading-relaxed">
+                            Assessoria em inventários judiciais e extrajudiciais; Partilha de bens; Testamentos e demais questões relacionadas à sucessão.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Card 5 -->
+                <div class="glass-card rounded-2xl p-6 flex flex-col justify-between reveal bg-[#01145A] hover:bg-[#042DA4] transition-colors duration-300">
+                    <div>
+                        <h3 class="font-serif text-xl font-bold text-gold-champagne mb-3">União Estável</h3>
+                        <p class="text-cream-200/80 text-xs sm:text-sm leading-relaxed">
+                            Reconhecimento e dissolução de união estável; Contrato de namoro; Contrato de convivência; Definição e alteração do regime de bens.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Card 6 -->
+                <div class="glass-card rounded-2xl p-6 flex flex-col justify-between reveal bg-[#01145A] hover:bg-[#042DA4] transition-colors duration-300">
+                    <div>
+                        <h3 class="font-serif text-xl font-bold text-gold-champagne mb-3">Filiação</h3>
+                        <p class="text-cream-200/80 text-xs sm:text-sm leading-relaxed">
+                            Investigação ou reconhecimento de paternidade e outras questões relacionadas à filiação.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Card 7 -->
+                <div class="glass-card rounded-2xl p-6 flex flex-col justify-between reveal bg-[#01145A] hover:bg-[#042DA4] transition-colors duration-300">
+                    <div>
+                        <h3 class="font-serif text-xl font-bold text-gold-champagne mb-3">Tutela e Curatela</h3>
+                        <p class="text-cream-200/80 text-xs sm:text-sm leading-relaxed">
+                            Ação de tutela e definição do responsável legal; Curatela e tomada de decisões; Nomeação, substituição ou remoção de tutor/curador; Prestação de contas e proteção patrimonial.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Card 8 -->
+                <div class="glass-card rounded-2xl p-6 flex flex-col justify-between reveal bg-[#01145A] hover:bg-[#042DA4] transition-colors duration-300">
+                    <div>
+                        <h3 class="font-serif text-xl font-bold text-gold-champagne mb-3">Planejamento Familiar e Patrimonial</h3>
+                        <p class="text-cream-200/80 text-xs sm:text-sm leading-relaxed">
+                            Orientação jurídica para organização do patrimônio e planejamento sucessório, buscando maior segurança jurídica para a família e preservação do patrimônio.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 3: RETORNO CLIENTES -->
+    <section id="retorno-clientes" class="py-20 md:py-28 relative overflow-hidden bg-[#01145A]">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            
+            <!-- Section Header -->
+            <div class="text-center max-w-3xl mx-auto mb-16 space-y-4 reveal">
+                <span class="text-xs font-bold uppercase tracking-widest text-gold">Depoimentos & Experiências</span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-cream-100">Retorno dos Clientes</h2>
+                <div class="w-16 h-1 bg-gold mx-auto rounded-full"></div>
+                <p class="text-cream-200/80 text-sm sm:text-base">
+                    A confiança depositada no trabalho é o maior indicador de um atendimento fundamentado em empatia, ética e excelência.
+                </p>
             </div>
 
-            <!-- Card Print 2 -->
-            <div class="glass-card rounded-2xl p-3 bg-[#01145A] border border-gold/20 reveal hover:border-gold/50 transition-all duration-300 relative group z-10 hover:z-50">
-                <div class="relative w-full aspect-[3/4] rounded-xl overflow-hidden bg-[#010D3B] border border-gold/15 transition-all duration-300 transform group-hover:scale-125 md:group-hover:scale-150 group-hover:shadow-[0_20px_50px_rgba(0,0,0,0.8)] group-hover:border-gold">
-                    <img src="img/WhatsApp Image 2026-11-19 at 11.30.53.jpeg" 
-                         alt="Depoimento 2" 
-                         onclick="window.open(this.src, '_blank')"
-                         class="w-full h-full object-cover object-top rounded-lg cursor-pointer transition-all duration-300 group-hover:object-contain bg-[#010D3B]"
-                         onerror="this.onerror=null; this.src='https://placehold.co/400x500/010D3B/CDCA7C?text=Print+2';" />
+            <!-- Grid de Depoimentos (Textos exatos dos prints) -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                
+                <!-- Feedback Card 1 -->
+                <div class="glass-card rounded-2xl p-6 relative flex flex-col justify-between reveal bg-[#01145A] hover:bg-[#042DA4] transition-colors duration-300">
+                    <div class="absolute -top-3 right-6 bg-gradient-to-r from-gold-champagne to-gold text-[#010D3B] text-[10px] uppercase tracking-wider font-bold px-3 py-1 rounded-full flex items-center gap-1 shadow-sm">
+                        <i class="fa-solid fa-circle-check text-xs"></i>
+                        <span>Cliente Verificado</span>
+                    </div>
+
+                    <div class="space-y-4">
+                        <div class="flex text-gold text-sm gap-1 pt-2">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+
+                        <p class="text-cream-200/90 text-xs sm:text-sm italic leading-relaxed">
+                            "Sei que a fada da justiça consegue tudo! Confio em tu"
+                        </p>
+                    </div>
+
+                    <div class="mt-6 pt-4 border-t border-gold-dark/30 flex items-center justify-between">
+                        <div>
+                            <span class="block font-serif font-semibold text-cream-100 text-sm">Cliente</span>
+                            <span class="text-[11px] text-gold-light">Atendimento via WhatsApp</span>
+                        </div>
+                        <i class="fa-solid fa-quote-right text-gold-dark/50 text-2xl"></i>
+                    </div>
                 </div>
+
+                <!-- Feedback Card 2 -->
+                <div class="glass-card rounded-2xl p-6 relative flex flex-col justify-between reveal bg-[#01145A] hover:bg-[#042DA4] transition-colors duration-300">
+                    <div class="absolute -top-3 right-6 bg-gradient-to-r from-gold-champagne to-gold text-[#010D3B] text-[10px] uppercase tracking-wider font-bold px-3 py-1 rounded-full flex items-center gap-1 shadow-sm">
+                        <i class="fa-solid fa-circle-check text-xs"></i>
+                        <span>Cliente Verificado</span>
+                    </div>
+
+                    <div class="space-y-4">
+                        <div class="flex text-gold text-sm gap-1 pt-2">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+
+                        <p class="text-cream-200/90 text-xs sm:text-sm italic leading-relaxed">
+                            "Olá Dra boa tarde! O processo ainda não foi resolvido e encerrado. Mas gostaria de parabenizar pelo trabalho em que está executando. Eu acabei de ler o seu anexo de ontem. Que vc venha crescendo cada dia mais e sucesso na carreira 👏👏"
+                        </p>
+                    </div>
+
+                    <div class="mt-6 pt-4 border-t border-gold-dark/30 flex items-center justify-between">
+                        <div>
+                            <span class="block font-serif font-semibold text-cream-100 text-sm">Cliente</span>
+                            <span class="text-[11px] text-gold-light">Atendimento via WhatsApp</span>
+                        </div>
+                        <i class="fa-solid fa-quote-right text-gold-dark/50 text-2xl"></i>
+                    </div>
+                </div>
+
+                <!-- Feedback Card 3 -->
+                <div class="glass-card rounded-2xl p-6 relative flex flex-col justify-between reveal bg-[#01145A] hover:bg-[#042DA4] transition-colors duration-300">
+                    <div class="absolute -top-3 right-6 bg-gradient-to-r from-gold-champagne to-gold text-[#010D3B] text-[10px] uppercase tracking-wider font-bold px-3 py-1 rounded-full flex items-center gap-1 shadow-sm">
+                        <i class="fa-solid fa-circle-check text-xs"></i>
+                        <span>Cliente Verificado</span>
+                    </div>
+
+                    <div class="space-y-4">
+                        <div class="flex text-gold text-sm gap-1 pt-2">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+
+                        <p class="text-cream-200/90 text-xs sm:text-sm italic leading-relaxed">
+                            "Obrigada Dra por tudo que tem me ajudado! Parabéns pelo profissionalismo"
+                        </p>
+                    </div>
+
+                    <div class="mt-6 pt-4 border-t border-gold-dark/30 flex items-center justify-between">
+                        <div>
+                            <span class="block font-serif font-semibold text-cream-100 text-sm">Cliente</span>
+                            <span class="text-[11px] text-gold-light">Atendimento via WhatsApp</span>
+                        </div>
+                        <i class="fa-solid fa-quote-right text-gold-dark/50 text-2xl"></i>
+                    </div>
+                </div>
+
             </div>
 
-            <!-- Card Print 3 -->
-            <div class="glass-card rounded-2xl p-3 bg-[#01145A] border border-gold/20 reveal hover:border-gold/50 transition-all duration-300 relative group z-10 hover:z-50">
-                <div class="relative w-full aspect-[3/4] rounded-xl overflow-hidden bg-[#010D3B] border border-gold/15 transition-all duration-300 transform group-hover:scale-125 md:group-hover:scale-150 group-hover:shadow-[0_20px_50px_rgba(0,0,0,0.8)] group-hover:border-gold">
-                    <img src="img/print3.jpeg" 
-                         alt="Depoimento 3" 
-                         onclick="window.open(this.src, '_blank')"
-                         class="w-full h-full object-cover object-top rounded-lg cursor-pointer transition-all duration-300 group-hover:object-contain bg-[#010D3B]"
-                         onerror="this.onerror=null; this.src='https://placehold.co/400x500/010D3B/CDCA7C?text=Print+3';" />
+            <!-- ALERTA DO GOLPE DO FALSO ADVOGADO -->
+            <div class="mt-16 pt-10 border-t border-gold-dark/40 max-w-4xl mx-auto text-center reveal">
+                
+                <!-- Título e Ícone Proporcionais -->
+                <div class="inline-flex items-center justify-center gap-3.5 mb-5">
+                    <svg class="w-9 h-9 sm:w-11 sm:h-11 text-gold shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path>
+                        <line x1="12" y1="9" x2="12" y2="13"></line>
+                        <line x1="12" y1="17" x2="12.01" y2="17"></line>
+                    </svg>
+                    <h4 class="font-serif text-xl sm:text-2xl md:text-3xl font-bold text-gold-champagne tracking-wide">
+                        Cuidado com o golpe do falso advogado!
+                    </h4>
                 </div>
+
+                <!-- Texto Maior e Bem Distribuído -->
+                <div class="space-y-3 text-sm sm:text-base text-cream-200/90 leading-relaxed">
+                    <p>
+                        O golpe do falso advogado tem sido uma preocupação crescente. Criminosos entram em contato com clientes, utilizando nomes e informações de profissionais da advocacia, para solicitar pagamentos indevidos, especialmente via PIX, sob a justificativa de liberação de valores ou andamento de processos judiciais.
+                    </p>
+                    <p class="font-medium text-cream-100">
+                        Desconfie de solicitações inesperadas de pagamentos, não compartilhe dados pessoais e sempre confirme a autenticidade do contato pelos canais oficiais do seu advogado.
+                    </p>
+                </div>
+
             </div>
 
         </div>
-
-        <!-- WhatsApp Direct Feedback CTA -->
-        <div class="mt-16 text-center reveal">
-            <p class="text-xs text-cream-300 mb-4">
-Cuidado com o golpe do falso advogado!
-O golpe do falso advogado tem sido uma preocupação crescente. Criminosos entram em contato com clientes, utilizando nomes e informações de profissionais da advocacia, para solicitar pagamentos indevidos, especialmente via PIX, sob a justificativa de liberação de valores ou andamento de processos judiciais.
-
-Desconfie de solicitações inesperadas de pagamentos, não compartilhe dados pessoais e sempre confirme a autenticidade do contato pelos canais oficiais do seu advogado.</p>
-        </div>
-
-    </div>
-</section>
+    </section>
 
     <!-- SECTION 4: FALE CONOSCO -->
-    <section id="fale-conosco" class="py-20 md:py-28 bg-[#01145A] border-t border-gold/10 relative">
+    <section id="fale-conosco" class="py-20 md:py-28 bg-[#01145A] border-t border-gold-dark/30 relative">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
                 
@@ -408,28 +452,26 @@ Desconfie de solicitações inesperadas de pagamentos, não compartilhe dados pe
                     </p>
 
                     <div class="space-y-4 pt-4">
-                        <div class="flex items-start gap-4 p-4 rounded-xl bg-[#01145A] border border-gold/15">
-                            <div class="bg-[#01145A]">
-                                <h4 class="text-xs text-gold uppercase tracking-wider font-semibold">WhatsApp Directo</h4>
-                                <a id="zap" href="https://wa.me/5511953584154" target="_blank" class="text-sm font-medium text-cream-100 hover:text-gold transition-colors">
+                        <div class="flex items-start gap-4 p-4 rounded-xl bg-[#010D3B]/60 border border-gold-dark/40">
+                            <div>
+                                <h4 class="text-xs text-gold uppercase tracking-wider font-semibold">WhatsApp Direto</h4>
+                                <a href="https://wa.me/5511953584154" target="_blank" class="text-sm font-medium text-cream-100 hover:text-gold-champagne transition-colors">
                                     (11) 95358-4154
                                 </a>
                                 <p class="text-[11px] text-cream-300">Resposta rápida em horário comercial</p>
                             </div>
                         </div>
 
-                        <div class="flex items-start gap-4 p-4 rounded-xl bg-[#01145A] border border-gold/15">
-                            
-                            <div class="bg-[#01145A]">
+                        <div class="flex items-start gap-4 p-4 rounded-xl bg-[#010D3B]/60 border border-gold-dark/40">
+                            <div>
                                 <h4 class="text-xs text-gold uppercase tracking-wider font-semibold">Registro Profissional</h4>
                                 <p class="text-sm font-medium text-cream-100">OAB/SP 473.360</p>
                                 <p class="text-[11px] text-cream-300">Ordem dos Advogados do Brasil - São Paulo</p>
                             </div>
                         </div>
 
-                        <div class="flex items-start gap-4 p-4 rounded-xl bg-[#01145A] border border-gold/15">
-                            
-                            <div class="bg-[#01145A]">
+                        <div class="flex items-start gap-4 p-4 rounded-xl bg-[#010D3B]/60 border border-gold-dark/40">
+                            <div>
                                 <h4 class="text-xs text-gold uppercase tracking-wider font-semibold">Sigilo & Ética</h4>
                                 <p class="text-sm font-medium text-cream-100">Atendimento Humanizado</p>
                                 <p class="text-[11px] text-cream-300">Análise individualizada de cada situação</p>
@@ -439,131 +481,131 @@ Desconfie de solicitações inesperadas de pagamentos, não compartilhe dados pe
                 </div>
 
                 <!-- Form Right Column -->
-               <div class="lg:col-span-7 reveal">
-    <!-- Card Principal do Formulário -->
-    <div class="glass-card rounded-2xl p-6 sm:p-8 relative bg-[#01145A] border border-gold/30 shadow-2xl">
-        
-        <!-- Cabeçalho Institucional -->
-        <div class="mb-8 border-b border-gold/15 pb-6">
-            <span class="text-[11px] font-semibold uppercase tracking-[0.2em] text-gold/90 block mb-1">
-                Atendimento Reservado
-            </span>
-            <h3 class="font-serif text-2xl sm:text-3xl font-bold text-cream-100 tracking-wide">
-                Solicitação de Consulta
-            </h3>
-            <p class="text-xs sm:text-sm text-cream-300/80 mt-2 leading-relaxed">
-                Preencha as informações abaixo para que possamos realizar uma análise prévia e direcionar o atendimento adequado ao seu caso.
-            </p>
-        </div>
+                <div class="lg:col-span-7 reveal">
+                    <!-- Card Principal do Formulário -->
+                    <div class="glass-card rounded-2xl p-6 sm:p-8 relative bg-[#01145A] border border-gold-dark/50 shadow-2xl">
+                        
+                        <!-- Cabeçalho Institucional -->
+                        <div class="mb-8 border-b border-gold-dark/30 pb-6">
+                            <span class="text-[11px] font-semibold uppercase tracking-[0.2em] text-gold block mb-1">
+                                Atendimento Reservado
+                            </span>
+                            <h3 class="font-serif text-2xl sm:text-3xl font-bold text-gold-champagne tracking-wide">
+                                Solicitação de Consulta
+                            </h3>
+                            <p class="text-xs sm:text-sm text-cream-300/80 mt-2 leading-relaxed">
+                                Preencha as informações abaixo para que possamos realizar uma análise prévia e direcionar o atendimento adequado ao seu caso.
+                            </p>
+                        </div>
 
-        <!-- Formulário -->
-        <form id="contact-form" class="space-y-3">
-            <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
-                <!-- Nome Completo -->
-                <div>
-                    <label for="name" class="block text-xs font-medium text-cream-200/90 mb-2 tracking-wide">
-                        Nome Completo <span class="text-gold">*</span>
-                    </label>
-                    <input type="text" id="name" required placeholder="Digite seu nome" 
-                           class="w-full px-4 py-3.5 rounded-lg bg-[#010D3B] border border-gold/20 text-cream-100 placeholder-cream-300/30 text-sm focus:outline-none focus:border-gold focus:ring-1 focus:ring-gold/30 transition-all duration-300">
-                </div>
+                        <!-- Formulário -->
+                        <form id="contact-form" class="space-y-4">
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                                <!-- Nome Completo -->
+                                <div>
+                                    <label for="name" class="block text-xs font-medium text-cream-200/90 mb-2 tracking-wide">
+                                        Nome Completo <span class="text-gold">*</span>
+                                    </label>
+                                    <input type="text" id="name" required placeholder="Digite seu nome" 
+                                           class="w-full px-4 py-3.5 rounded-lg bg-[#010D3B] border border-gold-dark/40 text-cream-100 placeholder-cream-300/30 text-sm focus:outline-none focus:border-gold-light focus:ring-1 focus:ring-gold/30 transition-all duration-300">
+                                </div>
 
-                <!-- Telefone / WhatsApp -->
-                <div>
-                    <label for="phone" class="block text-xs font-medium text-cream-200/90 mb-2 tracking-wide">
-                        Telefone / WhatsApp <span class="text-gold">*</span>
-                    </label>
-                    <input type="tel" id="phone" required placeholder="(11) 99999-9999" 
-                           class="w-full px-4 py-3.5 rounded-lg bg-[#010D3B] border border-gold/20 text-cream-100 placeholder-cream-300/30 text-sm focus:outline-none focus:border-gold focus:ring-1 focus:ring-gold/30 transition-all duration-300">
-                </div>
-            </div>
+                                <!-- Telefone / WhatsApp -->
+                                <div>
+                                    <label for="phone" class="block text-xs font-medium text-cream-200/90 mb-2 tracking-wide">
+                                        Telefone / WhatsApp <span class="text-gold">*</span>
+                                    </label>
+                                    <input type="tel" id="phone" required placeholder="(11) 99999-9999" 
+                                           class="w-full px-4 py-3.5 rounded-lg bg-[#010D3B] border border-gold-dark/40 text-cream-100 placeholder-cream-300/30 text-sm focus:outline-none focus:border-gold-light focus:ring-1 focus:ring-gold/30 transition-all duration-300">
+                                </div>
+                            </div>
 
-            <!-- Assunto Principal -->
-            <div>
-                <label for="subject" class="block text-xs font-medium text-cream-200/90 mb-2 tracking-wide">
-                    Área do Direito / Assunto <span class="text-gold">*</span>
-                </label>
-                <div class="relative">
-                    <select id="subject" 
-                            class="w-full px-4 py-3.5 rounded-lg bg-[#010D3B] border border-gold/20 text-cream-100 text-sm focus:outline-none focus:border-gold focus:ring-1 focus:ring-gold/30 transition-all duration-300 appearance-none cursor-pointer">
-                        <option value="Divórcio / Dissolução">Divórcio e Dissolução Familiar</option>
-                        <option value="Guarda e Convivência">Guarda e Regulamentação de Convivência</option>
-                        <option value="Pensão Alimentícia">Pensão Alimentícia (Fixação, Revisão ou Cobrança)</option>
-                        <option value="Inventário e Sucessões">Inventário, Partilha de Bens e Sucessões</option>
-                        <option value="União Estável">União Estável e Regime de Bens</option>
-                        <option value="Filiação">Reconhecimento / Investigação de Paternidade</option>
-                        <option value="Tutela e Curatela">Tutela e Curatela</option>
-                        <option value="Planejamento Patrimonial">Planejamento Familiar e Patrimonial</option>
-                        <option value="Outro Assunto">Outras Questões Jurídicas</option>
-                    </select>
-                    <!-- Ícone discreto de seta no Select -->
-                    <div class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-4 text-gold/70">
-                        <i class="fa-solid fa-chevron-down text-xs"></i>
+                            <!-- Assunto Principal -->
+                            <div>
+                                <label for="subject" class="block text-xs font-medium text-cream-200/90 mb-2 tracking-wide">
+                                    Área do Direito / Assunto <span class="text-gold">*</span>
+                                </label>
+                                <div class="relative">
+                                    <select id="subject" 
+                                            class="w-full px-4 py-3.5 rounded-lg bg-[#010D3B] border border-gold-dark/40 text-cream-100 text-sm focus:outline-none focus:border-gold-light focus:ring-1 focus:ring-gold/30 transition-all duration-300 appearance-none cursor-pointer">
+                                        <option value="Divórcio / Dissolução">Divórcio e Dissolução Familiar</option>
+                                        <option value="Guarda e Convivência">Guarda e Regulamentação de Convivência</option>
+                                        <option value="Pensão Alimentícia">Pensão Alimentícia (Fixação, Revisão ou Cobrança)</option>
+                                        <option value="Inventário e Sucessões">Inventário, Partilha de Bens e Sucessões</option>
+                                        <option value="União Estável">União Estável e Regime de Bens</option>
+                                        <option value="Filiação">Reconhecimento / Investigação de Paternidade</option>
+                                        <option value="Tutela e Curatela">Tutela e Curatela</option>
+                                        <option value="Planejamento Patrimonial">Planejamento Familiar e Patrimonial</option>
+                                        <option value="Outro Assunto">Outras Questões Jurídicas</option>
+                                    </select>
+                                    <!-- Ícone discreto de seta no Select -->
+                                    <div class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-4 text-gold">
+                                        <i class="fa-solid fa-chevron-down text-xs"></i>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Síntese do Caso / Mensagem -->
+                            <div>
+                                <label for="message" class="block text-xs font-medium text-cream-200/90 mb-2 tracking-wide">
+                                    Síntese do Caso <span class="text-gold">*</span>
+                                </label>
+                                <textarea id="message" rows="4" required placeholder="Relate sucintamente os fatos ou sua principal dúvida..." 
+                                          class="w-full px-4 py-3.5 rounded-lg bg-[#010D3B] border border-gold-dark/40 text-cream-100 placeholder-cream-300/30 text-sm focus:outline-none focus:border-gold-light focus:ring-1 focus:ring-gold/30 transition-all duration-300 resize-none"></textarea>
+                            </div>
+
+                            <!-- Botão de Envio Institucional -->
+                            <div class="pt-2">
+                                <button type="submit" 
+                                        class="gold-btn w-full py-4 rounded-lg text-xs font-semibold uppercase tracking-[0.15em] flex items-center justify-center gap-3 transition-all duration-300 shadow-md">
+                                    <i class="fa-solid fa-shield-halved text-sm"></i>
+                                    <span>Enviar para Avaliação Jurídica</span>
+                                </button>
+                            </div>
+
+                            <!-- Aviso de Sigilo Profissional -->
+                            <p class="text-[11px] text-cream-300/60 text-center flex items-center justify-center gap-1.5 pt-1">
+                                <i class="fa-solid fa-lock text-[10px] text-gold"></i>
+                                <span>As informações enviadas estão protegidas pelo sigilo profissional (Art. 7º, II da Lei 8.906/94).</span>
+                            </p>
+                        </form>
+
+                        <!-- Container de Notificação -->
+                        <div id="form-message" class="hidden mt-4 p-4 rounded-lg bg-[#010D3B] border border-gold/50 text-center text-xs text-gold-champagne font-medium"></div>
                     </div>
                 </div>
-            </div>
-
-            <!-- Síntese do Caso / Mensagem -->
-            <div>
-                <label for="message" class="block text-xs font-medium text-cream-200/90 mb-2 tracking-wide">
-                    Síntese do Caso <span class="text-gold">*</span>
-                </label>
-                <textarea id="message" rows="4" required placeholder="Relate sucintamente os fatos ou sua principal dúvida..." 
-                          class="w-full px-4 py-3.5 rounded-lg bg-[#010D3B] border border-gold/20 text-cream-100 placeholder-cream-300/30 text-sm focus:outline-none focus:border-gold focus:ring-1 focus:ring-gold/30 transition-all duration-300 resize-none"></textarea>
-            </div>
-
-            <!-- Botão de Envio Institucional -->
-            <div class="pt-2">
-                <button type="submit" 
-                        class="gold-btn w-full py-4 rounded-lg text-xs font-semibold uppercase tracking-[0.15em] flex items-center justify-center gap-3 transition-all duration-300 shadow-md hover:shadow-gold/20">
-                    <i class="fa-solid fa-shield-halved text-sm"></i>
-                    <span>Enviar para Avaliação Jurídica</span>
-                </button>
-            </div>
-
-            <!-- Aviso de Sigilo Profissional -->
-            <p class="text-[11px] text-cream-300/50 text-center flex items-center justify-center gap-1.5 pt-1">
-                <i class="fa-solid fa-lock text-[10px] text-gold/70"></i>
-                <span>As informações enviadas estão protegidas pelo sigilo profissional (Art. 7º, II da Lei 8.906/94).</span>
-            </p>
-        </form>
-
-        <!-- Container de Notificação -->
-        <div id="form-message" class="hidden mt-4 p-4 rounded-lg bg-[#010D3B] border border-gold/40 text-center text-xs text-gold font-medium"></div>
-    </div>
-</div>
 
             </div>
         </div>
     </section>
 
     <!-- FOOTER -->
-    <footer class="bg-[#01145A] border-t border-gold/20 pt-12 pb-8 text-cream-300 text-xs">
+    <footer class="bg-[#01145A] border-t border-gold-dark/40 pt-12 pb-8 text-cream-300 text-xs">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 pb-8 border-b border-gold/10">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 pb-8 border-b border-gold-dark/25">
                 
                 <!-- Brand Info -->
                 <div class="md:col-span-2 space-y-3">
                     <div class="flex items-center gap-3">
-                        <div class="w-10 h-10  flex items-center justify-center bg-blue-1000/80 group-hover:border-gold transition-colors">
-                      <img src="img/Logo - Janaina Lopes.png">  
+                        <div class="w-10 h-10 flex items-center justify-center bg-blue-1000/80 transition-colors">
+                            <img src="img/Logo - Janaina Lopes.png" alt="Logo Janaina Lopes">  
                         </div>
-                        <span class="font-serif text-base font-semibold text-cream-100">Janaina Lopes Advocacia</span>
+                        <span class="font-serif text-base font-semibold text-gold-champagne">Janaina Lopes Advocacia</span>
                     </div>
                     <p class="text-cream-300/80 max-w-md text-xs leading-relaxed">
                         Advocacia especializada em Direito de Família e Sucessões. Atendimento humanizado, técnico e individualizado com foco na segurança jurídica e proteção familiar.
                     </p>
-                    <span class="inline-block px-2.5 py-1 rounded  bg-[#01145A] text-gold text-[11px] font-mono border border-gold/20">OAB-SP 473.360</span>
+                    <span class="inline-block px-2.5 py-1 rounded bg-[#010D3B] text-gold-light text-[11px] font-mono border border-gold-dark/40">OAB-SP 473.360</span>
                 </div>
 
                 <!-- Quick Navigation -->
                 <div>
                     <h4 class="font-serif font-bold text-cream-100 text-sm mb-3">Links Rápidos</h4>
                     <ul class="space-y-2">
-                        <li><a href="#quem-somos" class="hover:text-gold transition-colors">Quem sou eu?</a></li>
-                        <li><a href="#areas-atuacao" class="hover:text-gold transition-colors">Áreas de Atuação</a></li>
-                        <li><a href="#retorno-clientes" class="hover:text-gold transition-colors">Retorno Clientes</a></li>
-                        <li><a href="#fale-conosco" class="hover:text-gold transition-colors">Fale Conosco</a></li>
+                        <li><a href="#quem-somos" class="hover:text-gold-champagne transition-colors">Quem sou eu?</a></li>
+                        <li><a href="#areas-atuacao" class="hover:text-gold-champagne transition-colors">Áreas de Atuação</a></li>
+                        <li><a href="#retorno-clientes" class="hover:text-gold-champagne transition-colors">Retorno Clientes</a></li>
+                        <li><a href="#fale-conosco" class="hover:text-gold-champagne transition-colors">Fale Conosco</a></li>
                     </ul>
                 </div>
 
@@ -573,7 +615,6 @@ Desconfie de solicitações inesperadas de pagamentos, não compartilhe dados pe
                     <p class="text-[11px] leading-relaxed text-cream-300/80">
                         Atendimentos presenciais e virtuais com agendamento prévio. Consulte disponibilidade via WhatsApp oficial.
                     </p>
-                    
                 </div>
 
             </div>
@@ -586,13 +627,12 @@ Desconfie de solicitações inesperadas de pagamentos, não compartilhe dados pe
     </footer>
 
     <!-- FLOATING WHATSAPP BUTTON -->
-    <a id="zap" href="https://wa.me/5511953584154?text=Olá,%20Dra.%20Janaina.%20Gostaria%20de%20agendar%20uma%20avaliação" 
+    <a href="https://wa.me/5511953584154?text=Olá,%20Dra.%20Janaina.%20Gostaria%20de%20agendar%20uma%20avaliação" 
        target="_blank" 
        rel="noopener noreferrer" 
        aria-label="Falar no WhatsApp"
        class="fixed bottom-6 right-6 z-50 w-14 h-14 bg-emerald-600 hover:bg-emerald-500 text-white rounded-full flex items-center justify-center shadow-2xl whatsapp-pulse transition-transform hover:scale-110">
         <i class="fa-brands fa-whatsapp text-3xl"></i>
-        <img src="img/whatsapp.png" alt="WhatsApp">
     </a>
 
     <!-- SCRIPTS -->
@@ -632,25 +672,20 @@ Desconfie de solicitações inesperadas de pagamentos, não compartilhe dados pe
                 formMessage.classList.remove('hidden');
                 return;
             }
-            const horaAtual = new Date()
+            const horaAtual = new Date();
+            const horario = horaAtual.getHours();
+            let saudacao = "Olá!";
 
-            const horario = horaAtual.getHours()
-            let saudacao = "oi"
-            // Format message for WhatsApp
-            if(horario >=4 && horario< 12){
-                        saudacao = "Bom dia!"
+            if (horario >= 4 && horario < 12) {
+                saudacao = "Bom dia!";
+            } else if (horario >= 12 && horario < 18) {
+                saudacao = "Boa tarde!";
+            } else {
+                saudacao = "Boa noite!";
+            }
 
-            }
-            else if(horario >=12 && horario<18){
-                       saudacao = "Boa tarde!"
-
-            }
-            else {
-                saudacao = "Boa noite!"
-            }
-            const text = `${saudacao}%0A%0A \n` +
-            `
-                        *Contato via Site - Janaina Lopes Advocacia*%0A%0A` +
+            const text = `${saudacao}%0A%0A` +
+                         `*Contato via Site - Janaina Lopes Advocacia*%0A%0A` +
                          `*Nome:* ${encodeURIComponent(name)}%0A` +
                          `*Telefone:* ${encodeURIComponent(phone)}%0A` +
                          `*Assunto:* ${encodeURIComponent(subject)}%0A` +
@@ -679,29 +714,29 @@ Desconfie de solicitações inesperadas de pagamentos, não compartilhe dados pe
                 }
             });
         }
-        function Online(){
-            const horaAtual = new Date()
 
-            const horario = horaAtual.getHours()
-            const Dia = horaAtual.getDay()
+        // Business Hours Status Indicator
+        function Online() {
+            const horaAtual = new Date();
+            const horario = horaAtual.getHours();
+            const Dia = horaAtual.getDay();
 
-            const diaUtil = Dia >=1 && Dia <=5
-            const horarioUtil = horario >=9 && horario < 18
+            const diaUtil = Dia >= 1 && Dia <= 5;
+            const horarioUtil = horario >= 9 && horario < 18;
             const ponto = document.getElementById("status-ponto");
 
-            if(diaUtil && horarioUtil){
+            if (diaUtil && horarioUtil) {
                 ponto.className = "w-2.5 h-2.5 rounded-full bg-emerald-500 animate-pulse shadow-[0_0_8px_#10B981]";
-                ponto.setAttribute("aria-label", "Online")
-                ponto.setAttribute("title", "Offline - Deixe sua mensagem");
-            }
-            else{
+                ponto.setAttribute("aria-label", "Online");
+                ponto.setAttribute("title", "Online - Atendimento em horário comercial");
+            } else {
                 ponto.className = "w-2.5 h-2.5 rounded-full bg-red-500 animate-pulse shadow-[0_0_8px_#EF4444]";
-                ponto.setAttribute("aria-label", "Offline")
+                ponto.setAttribute("aria-label", "Offline");
                 ponto.setAttribute("title", "Offline - Deixe sua mensagem");
             }
-
         }
-        Online()
+
+        Online();
         window.addEventListener('scroll', revealOnScroll);
         window.addEventListener('load', revealOnScroll);
     </script>
