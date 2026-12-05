@@ -77,6 +77,7 @@
                     <a href="#fale-conosco" class="text-sm font-medium text-cream-200 hover:text-gold-champagne transition-colors relative py-1 after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-0 after:h-[2px] after:bg-gold hover:after:w-full after:transition-all">Fale conosco</a>
                 </nav>
                 
+   
 
                 <!-- Mobile Hamburger Button -->
                 <div class="md:hidden flex items-center">
@@ -712,27 +713,7 @@
         }
 
         // Business Hours Status Indicator
-      function Online() {
-    const horaAtual = new Date();
-    const horario = horaAtual.getHours();
-    const Dia = horaAtual.getDay();
-
-    const diaUtil = Dia >= 1 && Dia <= 5;
-    const horarioUtil = horario >= 9 && horario < 18;
-    const ponto = document.getElementById("status-ponto");
-
-    if (diaUtil && horarioUtil) {
-        ponto.className = "w-2.5 h-2.5 rounded-full bg-emerald-500 animate-pulse shadow-[0_0_8px_#10B981]";
-        ponto.setAttribute("aria-label", "Online");
-        ponto.setAttribute("title", "Advogada online agora");
-    } else {
-        ponto.className = "w-2.5 h-2.5 rounded-full bg-red-500 animate-pulse shadow-[0_0_8px_#EF4444]";
-        ponto.setAttribute("aria-label", "Offline");
-        ponto.setAttribute("title", "Fora do horário comercial - Deixe sua mensagem");
-    }
-}
-
-Online();
+     
         window.addEventListener('scroll', revealOnScroll);
         window.addEventListener('load', revealOnScroll);
     </script>
